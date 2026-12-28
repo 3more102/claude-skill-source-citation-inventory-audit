@@ -1,0 +1,57 @@
+test_bad_identifier (test_cli.TestCLI.test_bad_identifier) ... ok
+test_bad_utf8 (test_cli.TestCLI.test_bad_utf8) ... ok
+test_check_lists_disjoint (test_cli.TestCLI.test_check_lists_disjoint) ... ok
+test_check_unknown_source_complete (test_cli.TestCLI.test_check_unknown_source_complete) ... ok
+test_check_unknown_source_partial (test_cli.TestCLI.test_check_unknown_source_partial) ... ok
+test_claim_requirement_not_boolean (test_cli.TestCLI.test_claim_requirement_not_boolean) ... ok
+test_combined_check_declarations_limit (test_cli.TestCLI.test_combined_check_declarations_limit) ... ok
+test_combined_row_limit (test_cli.TestCLI.test_combined_row_limit) ... ok
+test_context_version_missing (test_cli.TestCLI.test_context_version_missing) ... ok
+test_dangling_claim_complete (test_cli.TestCLI.test_dangling_claim_complete) ... ok
+test_dangling_source_complete (test_cli.TestCLI.test_dangling_source_complete) ... ok
+test_deterministic_unique_inventory_order (test_cli.TestCLI.test_deterministic_unique_inventory_order) ... ok
+test_directory_invalid (test_cli.TestCLI.test_directory_invalid) ... ok
+test_duplicate_checks_excluded (test_cli.TestCLI.test_duplicate_checks_excluded) ... ok
+test_duplicate_claim_excluded (test_cli.TestCLI.test_duplicate_claim_excluded) ... ok
+test_duplicate_json_keys_invalid (test_cli.TestCLI.test_duplicate_json_keys_invalid) ... ok
+test_duplicate_source_excluded (test_cli.TestCLI.test_duplicate_source_excluded) ... ok
+test_empty_scope_review (test_cli.TestCLI.test_empty_scope_review) ... ok
+test_failure_demo (test_cli.TestCLI.test_failure_demo) ... ok
+test_fifo_invalid (test_cli.TestCLI.test_fifo_invalid) ... ok
+test_frontmatter (test_cli.TestCLI.test_frontmatter) ... ok
+test_invalid_json (test_cli.TestCLI.test_invalid_json) ... ok
+test_invalid_unicode_identifier (test_cli.TestCLI.test_invalid_unicode_identifier) ... ok
+test_inventory_flag_not_boolean (test_cli.TestCLI.test_inventory_flag_not_boolean) ... ok
+test_long_file_invalid (test_cli.TestCLI.test_long_file_invalid) ... ok
+test_max_checks_per_source (test_cli.TestCLI.test_max_checks_per_source) ... ok
+test_missing_citation_complete (test_cli.TestCLI.test_missing_citation_complete) ... ok
+test_missing_citation_partial (test_cli.TestCLI.test_missing_citation_partial) ... ok
+test_missing_inventory_key (test_cli.TestCLI.test_missing_inventory_key) ... ok
+test_nonfinite_and_float_invalid (test_cli.TestCLI.test_nonfinite_and_float_invalid) ... ok
+test_optional_failed_requires_review (test_cli.TestCLI.test_optional_failed_requires_review) ... ok
+test_optional_not_run_informational (test_cli.TestCLI.test_optional_not_run_informational) ... ok
+test_partial_any_inventory_blocks_pass (test_cli.TestCLI.test_partial_any_inventory_blocks_pass) ... ok
+test_partial_demo (test_cli.TestCLI.test_partial_demo) ... ok
+test_pass_demo (test_cli.TestCLI.test_pass_demo) ... ok
+test_recursion_limit (test_cli.TestCLI.test_recursion_limit) ... ok
+test_repeated_declaration_invalid (test_cli.TestCLI.test_repeated_declaration_invalid) ... ok
+test_required_check_fail_and_linked (test_cli.TestCLI.test_required_check_fail_and_linked) ... ok
+test_required_check_missing (test_cli.TestCLI.test_required_check_missing) ... ok
+test_required_check_not_run (test_cli.TestCLI.test_required_check_not_run) ... ok
+test_required_check_unassessed (test_cli.TestCLI.test_required_check_unassessed) ... ok
+test_second_source_still_resolves (test_cli.TestCLI.test_second_source_still_resolves) ... ok
+test_seeded_independent_oracle (test_cli.TestCLI.test_seeded_independent_oracle) ... ok
+test_status_must_be_explicit (test_cli.TestCLI.test_status_must_be_explicit) ... ok
+test_status_wrong_type (test_cli.TestCLI.test_status_wrong_type) ... ok
+test_symlink_invalid (test_cli.TestCLI.test_symlink_invalid) ... ok
+test_undeclared_check_fails_even_partial (test_cli.TestCLI.test_undeclared_check_fails_even_partial) ... ok
+test_unknown_claim_partial (test_cli.TestCLI.test_unknown_claim_partial) ... ok
+test_unknown_field (test_cli.TestCLI.test_unknown_field) ... ok
+test_unknown_source_partial (test_cli.TestCLI.test_unknown_source_partial) ... ok
+test_unused_source_info_and_mandatory_checks (test_cli.TestCLI.test_unused_source_info_and_mandatory_checks) ... ok
+test_version_not_bool (test_cli.TestCLI.test_version_not_bool) ... ok
+
+----------------------------------------------------------------------
+Ran 52 tests in 1.510s
+
+OK

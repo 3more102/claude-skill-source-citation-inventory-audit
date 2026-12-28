@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "scope_id": "demo-report-v1",
+  "complete": {"claims": true, "sources": true, "citations": true, "checks": true},
+  "claims": [
+    {"claim_id": "C1", "paragraph_id": "P1", "citation_required": true},
+    {"claim_id": "C2", "paragraph_id": "P1", "citation_required": true},
+    {"claim_id": "C3", "paragraph_id": "P2", "citation_required": false}
+  ],
+  "sources": [
+    {"source_id": "S1", "required_checks": ["locator_review"], "optional_checks": ["edition_review"]},
+    {"source_id": "S2", "required_checks": ["metadata_review"], "optional_checks": []}
+  ],
+  "citations": [
+    {"claim_id": "C1", "source_id": "S1"},
+    {"claim_id": "C2", "source_id": "S1"},
+    {"claim_id": "C2", "source_id": "S2"}
+  ],
+  "checks": [
+    {"source_id": "S1", "check_id": "locator_review", "status": "pass"},
+    {"source_id": "S2", "check_id": "metadata_review", "status": "pass"}
+  ]
+}

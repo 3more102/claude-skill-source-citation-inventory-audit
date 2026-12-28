@@ -1,0 +1,95 @@
+{
+  "claim_results": [
+    {
+      "citation_required": true,
+      "claim_id": "C1",
+      "linked_sources": [],
+      "paragraph_id": "P1",
+      "status": "unassessed"
+    },
+    {
+      "citation_required": true,
+      "claim_id": "C2",
+      "linked_sources": [],
+      "paragraph_id": "P2",
+      "status": "unassessed"
+    }
+  ],
+  "complete": {
+    "checks": false,
+    "citations": false,
+    "claims": true,
+    "sources": false
+  },
+  "finding_counts": {
+    "fail": 0,
+    "info": 1,
+    "review": 7
+  },
+  "findings": [
+    {
+      "code": "partial_inventory",
+      "inventory": "sources",
+      "severity": "review"
+    },
+    {
+      "code": "partial_inventory",
+      "inventory": "citations",
+      "severity": "review"
+    },
+    {
+      "code": "partial_inventory",
+      "inventory": "checks",
+      "severity": "review"
+    },
+    {
+      "claim_id": "C1",
+      "code": "unassessed_source_reference",
+      "inventory": "citations",
+      "severity": "review",
+      "source_id": "S9"
+    },
+    {
+      "claim_id": "C1",
+      "code": "citation_unassessed",
+      "paragraph_id": "P1",
+      "severity": "review"
+    },
+    {
+      "claim_id": "C2",
+      "code": "citation_unassessed",
+      "paragraph_id": "P2",
+      "severity": "review"
+    },
+    {
+      "code": "source_citation_use_unassessed",
+      "severity": "info",
+      "source_id": "S1"
+    },
+    {
+      "check_id": "locator_review",
+      "code": "source_check_unassessed",
+      "required": true,
+      "severity": "review",
+      "source_id": "S1"
+    }
+  ],
+  "inventory_counts": {
+    "checks": 0,
+    "citations": 1,
+    "claims": 2,
+    "sources": 1
+  },
+  "resolved_citations": 0,
+  "schema_version": 1,
+  "scope_id": "demo-extract-v3",
+  "source_check_results": [
+    {
+      "check_id": "locator_review",
+      "required": true,
+      "source_id": "S1",
+      "status": "unassessed"
+    }
+  ],
+  "status": "review"
+}

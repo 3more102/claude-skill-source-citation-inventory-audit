@@ -1,0 +1,14 @@
+ef9266f4cc36f9bc4bdbd52b4a9e601b9f4c218e612ae08bbae7f23b5ed997ac  ./.claude/skills/source-citation-inventory-audit/SKILL.md
+1006d20a4579443409b2acda8db472d87ca8070c5f51a38101013e503d7c5217  ./.claude/skills/source-citation-inventory-audit/fixtures/fail.json
+dd68564f8e14aefb8f0626a166f0ae8f47dc1cd260ee41d930311ed71c67997e  ./.claude/skills/source-citation-inventory-audit/fixtures/partial.json
+c7ab64ca3353573bed547273acacca4d316afb227ea716c54e8a5d6d8aa0bae5  ./.claude/skills/source-citation-inventory-audit/fixtures/pass.json
+b7029b6628b333b7c5bd700e5d50e7afad4a5c94a25a9d7228b25d449d1f1e1f  ./.claude/skills/source-citation-inventory-audit/references/manifest.md
+cf249e00dec5f8cf895a3a040f7db7dac5d1f976501683038cdfafe4a739adec  ./.claude/skills/source-citation-inventory-audit/scripts/audit.py
+6feaded4e28ea86e001a6751b4e3d960e8b7c31b9616ff9936b79297086e809b  ./.gitignore
+5bb31bf8a0dad51366a1a0e2650378be6f59fcb24f5e92b57677de16337aa256  ./README.md
+f3e2ff7358498853a0e3b8dcc1c1e3a8d1b30c30f843d9dd398b5eb8cb684023  ./evidence/fail.json
+cc74acabe1df9dde79021e68119581fb167c34300da4689ee1458ab2b3aa684c  ./evidence/native-tests.txt
+3d28760bbd1f06abbd3b9817c57329af0e565d0192ec8a4e4d43d77fba148db7  ./evidence/partial.json
+a304b00b7ad950c63dee696c9286af03bdbc7de288301c64a1126742d44ab754  ./evidence/pass.json
+9d0ae83e540febd225949f3df4aba97c7a9f79fcf745d6c835780f52a57b50cf  ./evidence/runtime.txt
+e6918acdacfddc3fd4376d82e23234275ecdb492df3d7168e7e80088d4966e11  ./tests/test_cli.py

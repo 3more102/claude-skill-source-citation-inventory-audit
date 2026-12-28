@@ -1,0 +1,125 @@
+{
+  "claim_results": [
+    {
+      "citation_required": true,
+      "claim_id": "C1",
+      "linked_sources": [],
+      "paragraph_id": "P1",
+      "status": "unassessed"
+    },
+    {
+      "citation_required": true,
+      "claim_id": "C2",
+      "linked_sources": [
+        "S2"
+      ],
+      "paragraph_id": "P2",
+      "status": "linked"
+    },
+    {
+      "citation_required": true,
+      "claim_id": "C3",
+      "linked_sources": [],
+      "paragraph_id": "P3",
+      "status": "missing"
+    }
+  ],
+  "complete": {
+    "checks": true,
+    "citations": true,
+    "claims": true,
+    "sources": true
+  },
+  "finding_counts": {
+    "fail": 5,
+    "info": 2,
+    "review": 1
+  },
+  "findings": [
+    {
+      "claim_id": "C1",
+      "code": "duplicate_citation",
+      "positions": [
+        0,
+        1
+      ],
+      "severity": "fail",
+      "source_id": "S1"
+    },
+    {
+      "claim_id": "C3",
+      "code": "dangling_source_reference",
+      "inventory": "citations",
+      "severity": "fail",
+      "source_id": "S9"
+    },
+    {
+      "claim_id": "C1",
+      "code": "citation_unassessed",
+      "paragraph_id": "P1",
+      "severity": "review"
+    },
+    {
+      "claim_id": "C3",
+      "code": "required_citation_missing",
+      "paragraph_id": "P3",
+      "severity": "fail"
+    },
+    {
+      "code": "source_citation_use_unassessed",
+      "severity": "info",
+      "source_id": "S1"
+    },
+    {
+      "check_id": "locator_review",
+      "code": "source_check_failed",
+      "required": true,
+      "severity": "fail",
+      "source_id": "S1"
+    },
+    {
+      "check_id": "edition_review",
+      "code": "source_check_not_run",
+      "required": false,
+      "severity": "info",
+      "source_id": "S1"
+    },
+    {
+      "check_id": "metadata_review",
+      "code": "source_check_missing",
+      "required": true,
+      "severity": "fail",
+      "source_id": "S2"
+    }
+  ],
+  "inventory_counts": {
+    "checks": 2,
+    "citations": 4,
+    "claims": 3,
+    "sources": 2
+  },
+  "resolved_citations": 1,
+  "schema_version": 1,
+  "scope_id": "demo-report-v2",
+  "source_check_results": [
+    {
+      "check_id": "locator_review",
+      "required": true,
+      "source_id": "S1",
+      "status": "fail"
+    },
+    {
+      "check_id": "edition_review",
+      "required": false,
+      "source_id": "S1",
+      "status": "not_run"
+    },
+    {
+      "check_id": "metadata_review",
+      "required": true,
+      "source_id": "S2",
+      "status": "missing"
+    }
+  ],
+  "status": "fail"
+}
